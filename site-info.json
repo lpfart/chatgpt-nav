@@ -1054,7 +1054,9 @@
       "type": [
         "AI 图像处理",
         "AI 绘图"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][-1]timeout"
     },
     "https://bibigpt.co": {
       "type": [
@@ -2463,7 +2465,9 @@
         "AI 图像处理"
       ],
       "title": "Facecheck ID",
-      "desc": "利用人工智能技术通过照片在线查找人员。"
+      "desc": "利用人工智能技术通过照片在线查找人员。",
+      "needVerify": 1,
+      "errmsg": "[error][-1]timeout"
     },
     "https://fancy.tech": {
       "title": "Fancy Tech",
@@ -4344,9 +4348,7 @@
       "type": [
         "AI 图像处理",
         "AI 综合工具"
-      ],
-      "needVerify": 1,
-      "errmsg": "[error][-1]timeout"
+      ]
     },
     "https://meeting.iflyrec.com": {
       "title": "讯飞会议",
@@ -5847,7 +5849,7 @@
         "AI 图像处理",
         "AI 绘图"
       ],
-      "needVerify": 1,
+      "needVerify": 2,
       "errmsg": "[error][-1]getaddrinfo ENOTFOUND removewatermark.ai"
     },
     "https://replicate.com/lucataco/whisperspeech-small": {
@@ -10410,9 +10412,7 @@
       ],
       "type": [
         "AI 写作助手"
-      ],
-      "needVerify": 1,
-      "errmsg": "[error][-1]timeout"
+      ]
     },
     "https://www.xingyeai.com": {
       "type": [
@@ -10779,7 +10779,9 @@
         "FREEAPI",
         "API"
       ],
-      "lang": "zh"
+      "lang": "zh",
+      "needVerify": 1,
+      "errmsg": "[error][502]Bad Gateway"
     },
     "https://youyan.xyz/platform/home/prime": {
       "title": "有言",
