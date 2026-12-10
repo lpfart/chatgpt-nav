@@ -3595,7 +3595,7 @@
       ],
       "title": "AI改图神器",
       "desc": "AI万能图片编辑器，在线修改图片颜色尺寸；智能抠图去水印；AI/EPS/PSD/SVG全格式支持的在线图片编辑器。",
-      "needVerify": 2,
+      "needVerify": 3,
       "errmsg": "[error][-1]getaddrinfo ENOTFOUND img.logosc.cn"
     },
     "https://imglarger.com": {
@@ -5979,7 +5979,9 @@
       "type": [
         "AI 综合工具",
         "AI 国外工具"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][-1]timeout"
     },
     "https://saga.so/ai": {
       "title": "Saga AI",
@@ -6859,7 +6861,7 @@
         "AI 视频生成",
         "AI 开源工具"
       ],
-      "needVerify": 2,
+      "needVerify": 3,
       "errmsg": "[error][-1]timeout"
     },
     "https://wanxiang.aliyun.com": {
@@ -7116,7 +7118,9 @@
       ],
       "type": [
         "AI 写作助手"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][-1]timeout"
     },
     "https://www.5118.com/ai/articlegenius": {
       "type": [
@@ -7475,7 +7479,9 @@
         "国产大模型"
       ],
       "title": "百川智能",
-      "desc": "百川智能旗下的AI对话助手"
+      "desc": "百川智能旗下的AI对话助手",
+      "needVerify": 1,
+      "errmsg": "[error][-1]AggregateError [ETIMEDOUT]: \n    at internalConnectMultiple (node:net:1492:18)\n    at internalConnectMultiple (node:net:1568:5)\n    at Timeout.internalConnectMultipleTimeout (node:net:2188:"
     },
     "https://www.beatoven.ai": {
       "title": "Beatoven.ai",
@@ -9154,7 +9160,9 @@
         "AI 图像处理"
       ],
       "title": "图宇宙",
-      "desc": "图宇宙是计算美学是高品质的智能设计平台，致力于让每个人都能享受好设计。"
+      "desc": "图宇宙是计算美学是高品质的智能设计平台，致力于让每个人都能享受好设计。",
+      "needVerify": 1,
+      "errmsg": "[error][503]Service Temporarily Unavailable"
     },
     "https://www.notion.so": {
       "type": [
@@ -9660,7 +9668,9 @@
       "type": [
         "AI 文档办公",
         "AI 学习资源"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][-1]timeout"
     },
     "https://www.rezi.ai/ai-resume-builder": {
       "title": "Rezi",
