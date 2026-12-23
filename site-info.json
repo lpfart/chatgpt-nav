@@ -1054,7 +1054,9 @@
       "type": [
         "AI 图像处理",
         "AI 绘图"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][-1]timeout"
     },
     "https://bibigpt.co": {
       "type": [
@@ -1970,7 +1972,9 @@
         "AI 提示词",
         "AI 国外工具",
         "AI 写作助手"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][202]<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fai-prompt-library&y=ipr:3.42.157.127:1798070116.378\"></meta></head></html>"
     },
     "https://copaw.agentscope.io": {
       "title": "CoPaw",
@@ -2418,7 +2422,9 @@
       "type": [
         "AI 文档办公",
         "AI 学习资源"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][404]Not Found"
     },
     "https://explainthis.ai": {
       "title": "ExplainThis",
@@ -2705,9 +2711,7 @@
         "AI驱动",
         "网站编辑器",
         "托管服务"
-      ],
-      "needVerify": 1,
-      "errmsg": "[error][200]<!DOCTYPE html>\n<html lang=\"en\">\n\n  <head>\n    \n    \n    \n    \n    \n    \n    \n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\n    \n    <link rel=\"preconnect\" href=\"https://cdn.j"
+      ]
     },
     "https://fullpeace.cn": {
       "title": "风平智能",
@@ -5212,7 +5216,7 @@
       ],
       "title": "讯飞智作",
       "desc": "讯飞智作是一站式配音平台，可以提供AI文字转语音、语音合成、智能配音、AI虚拟主播等工具。",
-      "needVerify": 1,
+      "needVerify": 2,
       "errmsg": "[error][-1]timeout"
     },
     "https://photo.baidu.com/photasy/home": {
@@ -6084,9 +6088,7 @@
       ],
       "type": [
         "AI 视频生成"
-      ],
-      "needVerify": 1,
-      "errmsg": "[error][-1]timeout"
+      ]
     },
     "https://shangchenzhou.com/projects/CodeFormer/": {
       "title": "CodeFormer",
@@ -6762,7 +6764,9 @@
         "AI 视频生成"
       ],
       "title": "Virbo",
-      "desc": "Virbo是一款万兴科技旗下的数字人营销视频创作神器。"
+      "desc": "Virbo是一款万兴科技旗下的数字人营销视频创作神器。",
+      "needVerify": 1,
+      "errmsg": "[error][-1]timeout"
     },
     "https://vizard.ai": {
       "type": [
@@ -7124,9 +7128,7 @@
       ],
       "type": [
         "AI 写作助手"
-      ],
-      "needVerify": 3,
-      "errmsg": "[error][502]Bad Gateway"
+      ]
     },
     "https://www.5118.com/ai/articlegenius": {
       "type": [
@@ -7859,7 +7861,7 @@
         "AI 视频生成",
         "AI 写作助手"
       ],
-      "needVerify": 1,
+      "needVerify": 2,
       "errmsg": "[error][-1]getaddrinfo ENOTFOUND www.creatifyone.com"
     },
     "https://www.creativefabrica.com/spark": {
@@ -8872,7 +8874,9 @@
         "AI 聊天对话"
       ],
       "title": "零一万物",
-      "desc": "零一万物是由李开复老师创办的，致力于成为一家由技术愿景驱动、拥有卓越中国工程底蕴的创新企业，推动以基座大模型为突破的AI 2.0掀起技术、平台到应用多个层面的革命。"
+      "desc": "零一万物是由李开复老师创办的，致力于成为一家由技术愿景驱动、拥有卓越中国工程底蕴的创新企业，推动以基座大模型为突破的AI 2.0掀起技术、平台到应用多个层面的革命。",
+      "needVerify": 1,
+      "errmsg": "[error][-1]timeout"
     },
     "https://www.logoai.com": {
       "title": "LogoAI",
@@ -9169,7 +9173,9 @@
         "AI 图像处理"
       ],
       "title": "图宇宙",
-      "desc": "图宇宙是计算美学是高品质的智能设计平台，致力于让每个人都能享受好设计。"
+      "desc": "图宇宙是计算美学是高品质的智能设计平台，致力于让每个人都能享受好设计。",
+      "needVerify": 1,
+      "errmsg": "[error][-1]timeout"
     },
     "https://www.notion.so": {
       "type": [
@@ -9979,9 +9985,7 @@
       ],
       "type": [
         "AI 写作助手"
-      ],
-      "needVerify": 1,
-      "errmsg": "[error][408]Request Timeout"
+      ]
     },
     "https://www.swapstream.ai": {
       "title": "SwapStream",
@@ -10593,7 +10597,9 @@
       "type": [
         "AI 图像处理",
         "AI 国外工具"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][-1]read ECONNRESET"
     },
     "https://www.zoho.com/sheet/whats-new/zohosheet6.html": {
       "title": "Zoho Sheet",
