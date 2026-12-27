@@ -2081,7 +2081,9 @@
       ],
       "star": 2,
       "title": "阿里堆友",
-      "desc": "堆友是Alibaba Design打造的设计师全成长周期服务平台，围绕品质、效率、技能、成就、收入五大用户价值布局平台能力，全力服务设计师，旨在成为设计师的好朋友。"
+      "desc": "堆友是Alibaba Design打造的设计师全成长周期服务平台，围绕品质、效率、技能、成就、收入五大用户价值布局平台能力，全力服务设计师，旨在成为设计师的好朋友。",
+      "needVerify": 1,
+      "errmsg": "[error][-1]AggregateError [ETIMEDOUT]: \n    at internalConnectMultiple (node:net:1492:18)\n    at internalConnectMultiple (node:net:1568:5)\n    at Timeout.internalConnectMultipleTimeout (node:net:2188:"
     },
     "https://dashtoon.com": {
       "title": "Dashtoon",
@@ -6216,7 +6218,7 @@
       ],
       "title": "司马阅AI文档",
       "desc": "司马阅(SmartRead)，是一款AI文档阅读分析工具，通过聊天互动形式，精准地从复杂文档提取并分析信息，极大节省文档阅读和检索时间及便捷获取创新灵感，高效应用于工作、学习场景，如读行业市场报告、产品手册、法律文档、论文文献、电子书等。",
-      "needVerify": 1,
+      "needVerify": 2,
       "errmsg": "[error][-1]timeout"
     },
     "https://smodin.io/zh-cn": {
@@ -6758,7 +6760,9 @@
         "AI 视频生成"
       ],
       "title": "Virbo",
-      "desc": "Virbo是一款万兴科技旗下的数字人营销视频创作神器。"
+      "desc": "Virbo是一款万兴科技旗下的数字人营销视频创作神器。",
+      "needVerify": 1,
+      "errmsg": "[error][-1]timeout"
     },
     "https://vizard.ai": {
       "type": [
@@ -7027,7 +7031,9 @@
         "AI 写作助手"
       ],
       "title": "WordAi",
-      "desc": "10倍速AI内容输出！创建读者喜爱的优质内容"
+      "desc": "10倍速AI内容输出！创建读者喜爱的优质内容",
+      "needVerify": 1,
+      "errmsg": "[error][-1]timeout"
     },
     "https://wordvice.ai/cn": {
       "title": "Wordvice AI",
@@ -7121,7 +7127,7 @@
       "type": [
         "AI 写作助手"
       ],
-      "needVerify": 2,
+      "needVerify": 3,
       "errmsg": "[error][-1]timeout"
     },
     "https://www.5118.com/ai/articlegenius": {
@@ -7855,7 +7861,7 @@
         "AI 视频生成",
         "AI 写作助手"
       ],
-      "needVerify": 5,
+      "needVerify": 6,
       "errmsg": "[error][-1]getaddrinfo ENOTFOUND www.creatifyone.com"
     },
     "https://www.creativefabrica.com/spark": {
@@ -10587,7 +10593,9 @@
       "type": [
         "AI 图像处理",
         "AI 国外工具"
-      ]
+      ],
+      "needVerify": 1,
+      "errmsg": "[error][-1]read ECONNRESET"
     },
     "https://www.zoho.com/sheet/whats-new/zohosheet6.html": {
       "title": "Zoho Sheet",
